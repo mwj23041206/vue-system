@@ -1,4 +1,3 @@
-
 ```bash
 # vue-system
 Vue3 + Vite 教务后台管理系统
@@ -22,7 +21,9 @@ yarn dev
 ## 登录说明
 账号：自行填写测试账号
 密码：自行填写测试密码
+```
 ## 项目结构
+```bash
 src
 ├── assets        # 静态资源
 ├── components    # 页面组件
