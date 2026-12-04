@@ -1,5 +1,34 @@
-# Vue 3 + Vite
+```bash
+# vue-system
+Vue3 + Vite 教务后台管理系统
+实现用户登录、学生管理、课程管理、成绩管理功能
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+## 项目介绍
+基于 Vue3 开发的简易教务后台，包含登录页面、侧边栏布局，支持对用户、课程、成绩进行基础管理。
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## 技术栈
+- Vue3
+- Vite
+- Vue Router
+- 原生 CSS
+## 运行方式
+```
+```bash
+# 安装依赖
+yarn install
+# 启动开发服务
+yarn dev
+## 登录说明
+账号：自行填写测试账号
+密码：自行填写测试密码
+## 项目结构
+```
+src
+├── assets        # 静态资源
+├── components    # 页面组件
+├── router.js     # 路由配置
+├── main.js       # 入口文件
+```
+## 补充说明
+
+本项目为前端期末上机练习项目，暂无后端接口，数据为前端模拟。
